@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320"><rect width="480" height="320" fill="#EEF3FA"/><circle cx="410" cy="40" r="120" fill="#E3EBF8"/><circle cx="50" cy="310" r="100" fill="#E3EBF8"/>
+<defs><clipPath id="drum"><circle cx="240" cy="184" r="54"/></clipPath></defs>
+<rect x="158" y="38" width="180" height="256" rx="20" fill="#0A2240" opacity=".08"/>
+<rect x="150" y="28" width="180" height="256" rx="20" fill="#fff" stroke="#0A2240" stroke-width="4"/>
+<path d="M150 82h180" stroke="#0A2240" stroke-width="4"/>
+<rect x="172" y="46" width="62" height="18" rx="6" fill="#0A2240"/><circle cx="246" cy="55" r="5" fill="#E8A33D"/>
+<circle cx="296" cy="55" r="13" fill="#DCE6FA" stroke="#0A2240" stroke-width="3"/><path d="M296 55v-8" stroke="#0A2240" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240" cy="184" r="74" fill="#DCE6FA" stroke="#0A2240" stroke-width="5"/>
+<circle cx="240" cy="184" r="54" fill="#fff"/>
+<g clip-path="url(#drum)"><path d="M180 196q15-10 30 0t30 0t30 0t30 0V250H180z" fill="#1F4FD1"/>
+<circle cx="222" cy="214" r="5" fill="#fff" opacity=".7"/><circle cx="256" cy="224" r="3.5" fill="#fff" opacity=".7"/><circle cx="240" cy="206" r="3" fill="#fff" opacity=".7"/></g>
+<circle cx="240" cy="184" r="54" fill="none" stroke="#0A2240" stroke-width="3"/>
+<rect x="164" y="284" width="22" height="9" rx="3" fill="#0A2240"/><rect x="294" y="284" width="22" height="9" rx="3" fill="#0A2240"/>
+<path d="M104 176c0 0-14 18-14 28a14 14 0 0 0 28 0c0-10-14-28-14-28z" fill="#1F4FD1"/>
+<path d="M378 214c0 0-10 13-10 20a10 10 0 0 0 20 0c0-7-10-20-10-20z" fill="#1F4FD1" opacity=".55"/>
+</svg>
